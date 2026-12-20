@@ -1,0 +1,9 @@
+trial,condition,device_bpm,manual_bpm,difference_bpm,notes
+1,Resting,72,72,0,Sat still 2 min before trials
+2,Resting,75,74,1,
+3,Resting,71,72,-1,
+4,Resting,74,76,-2,
+5,Resting,73,74,-1,
+6,After light exercise,109,112,-3,After 30 star jumps
+7,After light exercise,114,116,-2,
+8,After light exercise,109,108,1,
