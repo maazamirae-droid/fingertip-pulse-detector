@@ -4,7 +4,7 @@ A proof-of-concept heart-rate monitor that estimates pulse rate from light refle
 
 > **Disclaimer:** This is an educational proof of concept. It is **not** a medical device and has not been clinically validated. Do not use it for diagnosis or health decisions.
 
-![Fingertip pulse detector showing BPM 72 on the LCD](images/build-bpm-72.png)
+![Fingertip pulse detector showing BPM 72 on the LCD](images/build-bpm-72.jpg)
 
 ## Features
 

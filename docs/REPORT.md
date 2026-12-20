@@ -99,7 +99,7 @@ Testing was carried out on 20 December 2026, on a single user (the author):
 | 7 | After light exercise | 114 | 116 | −2 |
 | 8 | After light exercise | 109 | 108 | +1 |
 
-![The finished build measuring 72 BPM at rest](../images/build-bpm-72.png)
+![The finished build measuring 72 BPM at rest](../images/build-bpm-72.jpg)
 
 ### Summary statistics
 
